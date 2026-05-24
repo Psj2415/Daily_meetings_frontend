@@ -10,7 +10,7 @@ const FRONTEND_URL =import.meta.env.VITE_FRONTEND_URL;
 
 const Hero =() => {
     const[chatId, setChatId]= useState("");  //STORE MEETING CODE
-    const[copied, setCopied]= useState(false);
+    const[copied, setCopied]= useState(false); //TRACK LINK COPIED OR NOT
     
     const generateCode = () => {
             const chars ="abcdefghijklmnopqrstuvwxyz";
@@ -29,7 +29,8 @@ const Hero =() => {
     };
 
     const copyText= () => {
-        window.navigator.clipboard.writeText(`${FRONTEND_URL}/call/${chatId}`);
+        //window.navigator.clipboard.writeText(`${FRONTEND_URL}/call/${chatId}`); i changed it for mob
+        window.navigator.clipboard.writeText(`${window.location.origin}/call/${chatId}`);
         setCopied(true);
         toast.success("Code copied to clipboard !");
     };
