@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer utilities{
+  .my-border {
+    @apply md:border md:border-gray-500 md:rounded-md;
+  }
+
+  .icon{
+    @apply flex items-center justify-center w-12 h-12 md:w-16 md:h-16 rounded-full bg-gray-700/30 cursor-pointer transition-all ease-in-out duration-300;
+  }
+
+  .icon:hover{
+    @apply shadow-[0_0_10px_rgba(219,39,119,1)];
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+::-webkit-scrollbar{
+  width: 5px;
+}
+
+::-webkit-scrollbar-track{
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+  background:  rgb(255 , 0 ,166);
+  border-radius: 999px;
+}
